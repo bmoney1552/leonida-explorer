@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Leonida Explorer \u2014 GTA VI Map Tracker",
+  "short_name": "Leonida",
+  "description": "Unofficial Leonida exploration map and local discovery tracker.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b1218",
+  "theme_color": "#101820",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
